@@ -1,0 +1,144 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main{
+     height: 100%;
+    width: 100%;
+      background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(download.jfif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.loginDetails{
+width: 300px;
+min-height: auto;
+color: black;
+background: white;
+ border-radius: 5px;
+
+}
+.header{
+    background: hsla(242, 17%, 42%, 0.658);
+    color: aliceblue;
+    padding: 20px 0;
+   
+}
+.top{
+    padding: 20px;
+     display: flex;
+     justify-content: center;
+    align-items: center;
+}
+#icon{
+    font-size: 25px;
+    color: blue;
+    margin: 4px;
+}
+.low{
+    display: flex;
+     justify-content: center;
+    align-items: center;
+}
+.form{
+   padding: 20px 0;
+     display: flex;
+     flex-direction: column;
+    align-items: center;
+}
+h2{
+    margin-top: 15px;
+    padding-top: 14px;
+}
+#lowerHeading{
+margin-bottom: 10px;
+padding-bottom: 5px;
+}
+#username,#password{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    padding: 5px;
+   border:1px solid #ccc;
+   border-radius: 5px;
+   border-bottom: 2px solid #ccc;
+}
+#name,#key{
+    margin-left: 15px;
+    height: 24px;
+    border: none;
+    outline: none;
+}
+#username:focus-within, 
+#password:focus-within {
+    border: 1px solid #007bff; /* Change to your bank's theme color */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3); /* Adds a soft glow */
+}
+.checkbox{
+     width: 80%; 
+   display: flex;
+   justify-content: space-between; 
+   align-items: center;
+   margin-top: 10px;
+   font-size: 14px;
+}
+.forgot-link {
+    color: #007bff; /* Banking blue to match your button */
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease; /* Makes the color change smooth */
+}
+.forgot-link:hover {
+    color: #0056b3; /* Darker blue when hovering */
+    text-decoration: underline; /* Adds the line back on hover */
+    text-shadow: 0px 0px 1px rgba(0, 123, 255, 0.2); /* Subtle glow effect */
+}
+.login-btn {
+    width: 80%; /* Covers 80% of loginDetails */
+    background-color: #007bff; /* Banking blue */
+    color: white;
+    padding: 12px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s;
+}
+
+/* Hover effect to make it feel interactive */
+.login-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Click effect */
+.login-btn:active {
+    transform: scale(0.98);
+}
+.create-account-section {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+.create-account-link {
+    color: #007bff; /* Use your main bank blue color */
+    text-decoration: none; /* Removes the default underline */
+    font-weight: bold;
+}
+
+.create-account-link:hover {
+    text-decoration: underline; /* Adds underline only on hover */
+}
+
